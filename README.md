@@ -1,5 +1,7 @@
 # Marketing Campaign Analysis
 
+**📊 [Live interactive dashboard](https://shibliahd.github.io/dashboards/marketing/)**: filter the data and hover any chart.
+
 Which customers say yes to a marketing campaign, what do they buy, and where do they buy it? This is the kind of question I worked on for years as a brand manager, answered here with SQL.
 
 **Tools:** MySQL (CTEs, window functions: `ROW_NUMBER`, `NTILE`, `SUM() OVER`) · Python for charts
