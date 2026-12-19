@@ -45,7 +45,7 @@ CREATE TABLE marketing_raw (
 LOAD DATA LOCAL INFILE 'data/raw/marketing_campaign.csv'
 INTO TABLE marketing_raw
 FIELDS TERMINATED BY '\t'
-LINES TERMINATED BY '\n'
+LINES TERMINATED BY '\r\n'   -- this file uses Windows line endings
 IGNORE 1 LINES
 (ID, Year_Birth, Education, Marital_Status, @income, Kidhome, Teenhome, Dt_Customer,
  Recency, MntWines, MntFruits, MntMeatProducts, MntFishProducts, MntSweetProducts,
